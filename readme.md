@@ -10,7 +10,7 @@ A meticulously curated compilation of outstanding libraries, projects, tutorials
 Our repository is **automatically updated** with the latest **Tabular Deep Learning related research papers from arXiv**, ensuring that users have access to the most up-to-date advancements in the field. Whether you're a researcher, developer, or enthusiast, this collection provides a centralized hub for everything Tabular Deep Learning related.
 
 ## Last Updated
-December 3, 2026 at 10:26:12 PM UTC
+December 4, 2026 at 11:45:42 AM UTC
 
 
 ## Table of Contents
@@ -26,7 +26,7 @@ December 3, 2026 at 10:26:12 PM UTC
   - [Star History](#star-history)
 
 
-## Papers (562)
+## Papers (563)
 - [TabulaTime: A Novel Multimodal Deep Learning Framework for Advancing Acute Coronary Syndrome Prediction through Environmental and Clinical Data Integration](https://arxiv.org/abs/2502.17049)
 - [A Generative Approach to Credit Prediction with Learnable Prompts for Multi-scale Temporal Representation Learning](https://arxiv.org/abs/2404.13004)
 - [GeoAggregator: An Efficient Transformer Model for Geo-Spatial Tabular Data](https://arxiv.org/abs/2502.15032)
@@ -589,6 +589,7 @@ December 3, 2026 at 10:26:12 PM UTC
 - [Joint Classification and Generation on Tabular Data: an Empirical Study](https://arxiv.org/abs/2611.32225)
 - [Random Voronoi Networks](https://arxiv.org/abs/2611.33875)
 - [Reinforcement Learning for Online Resource Allocation Against an Adaptive Adversary](https://arxiv.org/abs/2611.39876)
+- [Unimodal, Calibrated, and Order-Aware: A Deep Architecture for Reliable Ordinal Regression](https://arxiv.org/abs/2612.05653)
 
 
 ## Library
