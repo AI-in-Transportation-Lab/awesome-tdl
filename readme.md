@@ -10,7 +10,7 @@ A meticulously curated compilation of outstanding libraries, projects, tutorials
 Our repository is **automatically updated** with the latest **Tabular Deep Learning related research papers from arXiv**, ensuring that users have access to the most up-to-date advancements in the field. Whether you're a researcher, developer, or enthusiast, this collection provides a centralized hub for everything Tabular Deep Learning related.
 
 ## Last Updated
-December 9, 2026 at 08:06:33 AM UTC
+December 10, 2026 at 11:41:58 AM UTC
 
 
 ## Table of Contents
@@ -26,7 +26,7 @@ December 9, 2026 at 08:06:33 AM UTC
   - [Star History](#star-history)
 
 
-## Papers (568)
+## Papers (570)
 - [TabulaTime: A Novel Multimodal Deep Learning Framework for Advancing Acute Coronary Syndrome Prediction through Environmental and Clinical Data Integration](https://arxiv.org/abs/2502.17049)
 - [A Generative Approach to Credit Prediction with Learnable Prompts for Multi-scale Temporal Representation Learning](https://arxiv.org/abs/2404.13004)
 - [GeoAggregator: An Efficient Transformer Model for Geo-Spatial Tabular Data](https://arxiv.org/abs/2502.15032)
@@ -595,6 +595,8 @@ December 9, 2026 at 08:06:33 AM UTC
 - [Why centroids starve: the averaging bias behind dead-cluster revival in moving-average k-means](https://arxiv.org/abs/2612.10064)
 - [Mathematical and AI-Driven Methods for Bead Geometry Prediction in Additive Manufacturing and Cladding](https://arxiv.org/abs/2612.13327)
 - [VESPER: Variable-Specific Regularization for Enhancing Predictive Performance in Tabular Deep Learning](https://arxiv.org/abs/2612.12720)
+- [LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles](https://arxiv.org/abs/2612.15196)
+- [DNOF: Diverse Neural Oblique Forest for High Dimensional, Low Sample Size Tabular Learning](https://arxiv.org/abs/2612.14618)
 
 
 ## Library
