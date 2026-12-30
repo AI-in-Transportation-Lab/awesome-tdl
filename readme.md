@@ -10,7 +10,7 @@ A meticulously curated compilation of outstanding libraries, projects, tutorials
 Our repository is **automatically updated** with the latest **Tabular Deep Learning related research papers from arXiv**, ensuring that users have access to the most up-to-date advancements in the field. Whether you're a researcher, developer, or enthusiast, this collection provides a centralized hub for everything Tabular Deep Learning related.
 
 ## Last Updated
-December 29, 2026 at 05:02:47 AM UTC
+December 30, 2026 at 03:52:20 AM UTC
 
 
 ## Table of Contents
@@ -26,7 +26,7 @@ December 29, 2026 at 05:02:47 AM UTC
   - [Star History](#star-history)
 
 
-## Papers (578)
+## Papers (581)
 - [TabulaTime: A Novel Multimodal Deep Learning Framework for Advancing Acute Coronary Syndrome Prediction through Environmental and Clinical Data Integration](https://arxiv.org/abs/2502.17049)
 - [A Generative Approach to Credit Prediction with Learnable Prompts for Multi-scale Temporal Representation Learning](https://arxiv.org/abs/2404.13004)
 - [GeoAggregator: An Efficient Transformer Model for Geo-Spatial Tabular Data](https://arxiv.org/abs/2502.15032)
@@ -605,6 +605,9 @@ December 29, 2026 at 05:02:47 AM UTC
 - [A Scalable Deep Graph Generative Framework for Digital Twin Networks](https://arxiv.org/abs/2612.40400)
 - [Learning Instance-Specific Neural Decision Trees with Hypernetworks](https://arxiv.org/abs/2612.39928)
 - [Folding Pretrained Tabular Foundation Models](https://arxiv.org/abs/2612.42556)
+- [TALENT: A Tabular Analytics and Learning Toolbox](https://arxiv.org/abs/2407.04057)
+- [ZENITH: An Algorithm for Automated Learning Rate Adaptation](https://arxiv.org/abs/2601.15212)
+- [General-purpose tabular foundation models outperform domain specific-models for critical heat flux prediction across fluids and geometries](https://arxiv.org/abs/2612.43112)
 
 
 ## Library
